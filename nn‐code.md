@@ -22,7 +22,7 @@ The **nn-code** is a Web Component for displaying syntax-highlighted JavaScript,
 | nn-string | Quoted strings |
 | nn-comment | Single- and multi-line comments |
 | nn-number | Numeric literals |
-| nn-type | HTML-like tags such as <div> |
+| nn-type | HTML-like tags such as **div** |
 | nn-parenthesis | Brackets, braces, and parentheses |
 | nn-n-line | Line breaks |
 | nn-tab | Tabs |
