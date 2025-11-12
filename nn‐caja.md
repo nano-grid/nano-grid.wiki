@@ -9,7 +9,7 @@ The **nn-caja** is a Web Component that acts as a styled container. It supports 
   padding="2rem"
   max-width="800px"
 >
-  <p>Thiscontentisinsideapaddedbox.</p>
+  <p>This content is inside a padded box.</p>
 </nn-caja>
 ```
 
