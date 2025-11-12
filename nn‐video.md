@@ -1,6 +1,6 @@
 # nn-video
 
-The **nn-video** component wraps a native <video> element and allows you to declaratively set the video source, format, and width via attributes.
+The **nn-video** component wraps a native **video** element and allows you to declaratively set the video source, format, and width via attributes.
 
 ## Usage
 
